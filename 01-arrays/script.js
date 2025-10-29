@@ -23,7 +23,8 @@ const lastTeacher = teachers.splice(7,1);
 console.log(lastTeacher)
 
 // 4. Rimuovi il primo insegnante dall'array e salvalo nella variabile firstTeacher qui sotto
-const firstTeacher = teachers(0,1);
+const firstTeacher = teachers.splice(0,1);
+console.log(firstTeacher)
 
 // 5. Aggiungi un insegnante di nome 'Vanessa' alla fine dell'array teachers
 
